@@ -2,8 +2,8 @@
     "id":  "boosteroid",
     "name":  "Boosteroid",
     "publisher":  "DeepPlay",
-    "version":  "0.9",
-    "versionCode":  9,
+    "version":  "0.10",
+    "versionCode":  10,
     "api":  1,
     "apiMinor":  5,
     "requires":  "A Boosteroid account with a subscription",
@@ -11,14 +11,14 @@
     "description":  "Sign in to Boosteroid with a QR code on your phone, then browse and search the games in your Boosteroid library. Play them on the PS3 (Project DeepWater 00.72 and on): Start + Select leaves a game, L3 + R3 is the Xbox button. Not made by or affiliated with Boosteroid. Built on what the open-source ZERODROID client worked out.",
     "tags":  "Streaming,Cloud",
     "colors":  "6A3DE8,2A1466,0B0620",
-    "whatsNew":  "A new look, Boosteroid\u0027s own: the game in focus fills the screen, with PLAY and Add to my games, then My games, the whole Catalogue by genre and order, and Search, on wide cards (needs Project DeepWater 00.73).",
-    "updated":  "2026-11-21T15:09:29Z",
+    "whatsNew":  "Fixes and improvements to playing games.",
+    "updated":  "2026-11-30T03:34:23Z",
     "apps":  "deepwater",
     "minAppVersion":  71,
     "module":  {
                    "path":  "deepwater/boosteroid/module.sprx",
-                   "size":  51513,
-                   "sha256":  "80db4bb6e8e69030a5273d38740767288dcdee77b72791de0d98353f63a93ab1"
+                   "size":  53370,
+                   "sha256":  "b2dd60d8065a1c2a2bf5fe22d4769915d7317d91c3e23a48b155a055eecded41"
                },
     "icon":  {
                  "path":  "deepwater/boosteroid/icon.png",

@@ -4,7 +4,7 @@ Play the mobile games CloudMoon streams from cloud Android phones (Roblox, Gensh
 
 | | |
 | --- | --- |
-| Version | 0.5 |
+| Version | 0.6 |
 | Publisher | DeepPlay |
 | Needs | Nothing: CloudMoon's free play time as a guest, or your own CloudMoon account |
 | Kind | Streaming, Cloud, Mobile |

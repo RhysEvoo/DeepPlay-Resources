@@ -1,14 +1,14 @@
 {
     "catalog":  1,
     "channel":  "early",
-    "updated":  "2026-11-22T19:35:46Z",
+    "updated":  "2026-11-30T03:34:23Z",
     "plugins":  [
                     {
                         "id":  "boosteroid",
                         "name":  "Boosteroid",
                         "publisher":  "DeepPlay",
-                        "version":  "0.9",
-                        "versionCode":  9,
+                        "version":  "0.10",
+                        "versionCode":  10,
                         "api":  1,
                         "apiMinor":  5,
                         "requires":  "A Boosteroid account with a subscription",
@@ -16,14 +16,14 @@
                         "description":  "Sign in to Boosteroid with a QR code on your phone, then browse and search the games in your Boosteroid library. Play them on the PS3 (Project DeepWater 00.72 and on): Start + Select leaves a game, L3 + R3 is the Xbox button. Not made by or affiliated with Boosteroid. Built on what the open-source ZERODROID client worked out.",
                         "tags":  "Streaming,Cloud",
                         "colors":  "6A3DE8,2A1466,0B0620",
-                        "whatsNew":  "A new look, Boosteroid\u0027s own: the game in focus fills the screen, with PLAY and Add to my games, then My games, the whole Catalogue by genre and order, and Search, on wide cards (needs Project DeepWater 00.73).",
-                        "updated":  "2026-11-21T15:09:29Z",
+                        "whatsNew":  "Fixes and improvements to playing games.",
+                        "updated":  "2026-11-30T03:34:23Z",
                         "apps":  "deepwater",
                         "minAppVersion":  71,
                         "module":  {
                                        "path":  "deepwater/boosteroid/module.sprx",
-                                       "size":  51513,
-                                       "sha256":  "80db4bb6e8e69030a5273d38740767288dcdee77b72791de0d98353f63a93ab1"
+                                       "size":  53370,
+                                       "sha256":  "b2dd60d8065a1c2a2bf5fe22d4769915d7317d91c3e23a48b155a055eecded41"
                                    },
                         "icon":  {
                                      "path":  "deepwater/boosteroid/icon.png",
@@ -40,8 +40,8 @@
                         "id":  "cloudmoon",
                         "name":  "CloudMoon",
                         "publisher":  "DeepPlay",
-                        "version":  "0.5",
-                        "versionCode":  5,
+                        "version":  "0.6",
+                        "versionCode":  6,
                         "api":  1,
                         "apiMinor":  24,
                         "requires":  "Nothing: CloudMoon\u0027s free play time as a guest, or your own CloudMoon account",
@@ -49,14 +49,14 @@
                         "description":  "Play the mobile games CloudMoon streams from cloud Android phones (Roblox, Genshin Impact and more) on your PS3: as a guest with CloudMoon\u0027s free play time, or signed in with your own CloudMoon account from your phone. The controller plays each game on its own layout (L3 + R3 for a pointer), and a USB keyboard and mouse play as on CloudMoon\u0027s website. Not made by or affiliated with CloudMoon.",
                         "tags":  "Streaming,Cloud,Mobile",
                         "colors":  "7B61FF,2B1F66,0A0820",
-                        "whatsNew":  "Games play now, on DeepPlay\u0027s stream screen. Sign in with your own CloudMoon account (scan the QR code on the Account tab). The controller plays on each game\u0027s layout; L3 + R3 switches to a pointer. USB keyboard and mouse supported. Pick CloudMoon\u0027s server in Settings, Plugins, CloudMoon.",
-                        "updated":  "2026-11-22T17:27:03Z",
+                        "whatsNew":  "Fixes and improvements to playing games.",
+                        "updated":  "2026-11-30T03:34:05Z",
                         "apps":  "deepwater",
                         "minAppVersion":  77,
                         "module":  {
                                        "path":  "deepwater/cloudmoon/module.sprx",
-                                       "size":  52610,
-                                       "sha256":  "62a11326ee3072b7d3ad5486b6a3cbddf67beb42c584187821ecc20d418ad626"
+                                       "size":  55131,
+                                       "sha256":  "7997040f6321e80ab5fc6b9da8ff448f9bea2a0105bc84eeb43b25defc300750"
                                    },
                         "icon":  {
                                      "path":  "deepwater/cloudmoon/icon.png",
@@ -106,8 +106,8 @@
                         "id":  "discord",
                         "name":  "Discord Activity",
                         "publisher":  "DeepPlay",
-                        "version":  "1.15",
-                        "versionCode":  21,
+                        "version":  "1.16",
+                        "versionCode":  22,
                         "api":  1,
                         "apiMinor":  6,
                         "requires":  "A Discord account (or DeepPlay Companion on your PC)",
@@ -115,14 +115,14 @@
                         "description":  "Shows DeepPlay as your activity on Discord, with the game you\u0027re playing, its box art and how long you\u0027ve been playing: Xbox Cloud Gaming, GeForce NOW, Xbox Remote Play and PC Streaming. Sign in with your Discord account by QR code and it works straight from your PS3, no PC needed, or let DeepPlay Companion pass it to Discord on your PC. Turn it off any time.",
                         "tags":  "Social,Discord",
                         "colors":  "5865F2,2B2F8F,0B0C24",
-                        "whatsNew":  "Your Discord status shows the new DeepPlay and Project DeepWater logos.",
-                        "updated":  "2026-11-16T14:44:41Z",
+                        "whatsNew":  "Discord Activity lives in Settings now, with a switch for each thing you share: apps, DeepHub, the web browser, cloud games, YouTube videos, YouTube Music songs and more. CPU and RSX temperatures are off unless you turn them on.",
+                        "updated":  "2026-11-30T03:33:46Z",
                         "apps":  "deepwater",
                         "minAppVersion":  57,
                         "module":  {
                                        "path":  "deepwater/discord/module.sprx",
-                                       "size":  26226,
-                                       "sha256":  "f5d6496161a2e1768ad347bbae4113d8a0b1866dda92a83693b8ba9068b805c8"
+                                       "size":  26946,
+                                       "sha256":  "a05693103cceb5fad20d79a581be9505f51e0ee59b14ff5c09421072ce0cdda2"
                                    },
                         "icon":  {
                                      "path":  "deepwater/discord/icon.png",
@@ -170,35 +170,35 @@
                     },
                     {
                         "id":  "pc-streaming",
-                        "name":  "PC Streaming",
+                        "name":  "Harbour",
                         "publisher":  "DeepPlay",
-                        "version":  "1.11",
-                        "versionCode":  13,
+                        "version":  "1.12",
+                        "versionCode":  14,
                         "api":  1,
                         "apiMinor":  6,
                         "requires":  "DeepPlay Companion on your Windows PC",
-                        "pitch":  "Your Windows PC\u0027s games and desktop, on your TV.",
-                        "description":  "Stream games and your desktop from a Windows PC running DeepPlay Companion. Use the controller as a gamepad, or as a mouse and keyboard with the on-screen keyboard. A USB keyboard and mouse plugged into the PS3 work on the PC as they are.",
-                        "tags":  "Streaming,PC",
+                        "pitch":  "Your PC\u0027s games and desktop on your TV, and casting from your phone.",
+                        "description":  "Harbour (was PC Streaming) brings your Windows PC to your TV: stream games and the desktop from a PC running DeepPlay Companion, with the controller as a gamepad or as a mouse and keyboard with the on-screen keyboard. A USB keyboard and mouse plugged into the PS3 work on the PC as they are. Casting is built in (DeepPlay Cast is part of Harbour now): phones and computers on the same Wi-Fi cast videos, music and photos to the PS3 from casting apps such as Windows\u0027 Cast to Device, VLC or BubbleUPnP, or from any browser with the web remote.",
+                        "tags":  "Streaming,PC,Media",
                         "colors":  "6B3CF0,2A1673,0A0624",
-                        "whatsNew":  "A USB keyboard and mouse plugged into the PS3 now work on your PC as a real keyboard and mouse, in games and on the desktop. Needs DeepWater 00.77 and the latest DeepPlay Companion; with an older Companion they play as a controller. The Windows key or F1 opens DeepPlay\u0027s menu.",
-                        "updated":  "2026-11-22T19:35:46Z",
+                        "whatsNew":  "Now called Harbour, an app of its own: your PCs, casting and settings in one place, with Stream, Desktop and Games on each PC. Casting is built in (DeepPlay Cast is part of Harbour now): cast videos, music and photos from your phone or computer, or scan the web remote\u0027s QR code. Best with Project DeepWater 01.00.",
+                        "updated":  "2026-11-30T03:33:06Z",
                         "apps":  "deepwater",
                         "minAppVersion":  57,
                         "module":  {
                                        "path":  "deepwater/pc-streaming/module.sprx",
-                                       "size":  22046,
-                                       "sha256":  "3b6d9932aa5594428004e0751e8301e5eac6403fb7881d8f5f72206782fb92a1"
+                                       "size":  58052,
+                                       "sha256":  "dabd1c3b4bbb824c83550ff711ee5960386c8e16cfc81b605567c02077c3cea6"
                                    },
                         "icon":  {
                                      "path":  "deepwater/pc-streaming/icon.png",
-                                     "size":  14482,
-                                     "sha256":  "fb67b99dea96eda38ed14c0be899472d3ba697c12fbd8fea1b9914d65b37c286"
+                                     "size":  13512,
+                                     "sha256":  "e317ef5e785e19c36053f64b6f237adc52dfd72cc9cc8bad4fcdb52b687a1047"
                                  },
                         "background":  {
                                            "path":  "deepwater/pc-streaming/background.jpg",
-                                           "size":  204247,
-                                           "sha256":  "89fe493c00cf7c8d8ad5f1ae327e28465b54d1d7eca726a4714f9fd5cc155eb8"
+                                           "size":  87180,
+                                           "sha256":  "d074cf995578cc6ff72103019ff73b7223bd6f9bd375f49405b0cefc2e079087"
                                        }
                     },
                     {

@@ -2,8 +2,8 @@
     "id":  "cloudmoon",
     "name":  "CloudMoon",
     "publisher":  "DeepPlay",
-    "version":  "0.5",
-    "versionCode":  5,
+    "version":  "0.6",
+    "versionCode":  6,
     "api":  1,
     "apiMinor":  24,
     "requires":  "Nothing: CloudMoon\u0027s free play time as a guest, or your own CloudMoon account",
@@ -11,14 +11,14 @@
     "description":  "Play the mobile games CloudMoon streams from cloud Android phones (Roblox, Genshin Impact and more) on your PS3: as a guest with CloudMoon\u0027s free play time, or signed in with your own CloudMoon account from your phone. The controller plays each game on its own layout (L3 + R3 for a pointer), and a USB keyboard and mouse play as on CloudMoon\u0027s website. Not made by or affiliated with CloudMoon.",
     "tags":  "Streaming,Cloud,Mobile",
     "colors":  "7B61FF,2B1F66,0A0820",
-    "whatsNew":  "Games play now, on DeepPlay\u0027s stream screen. Sign in with your own CloudMoon account (scan the QR code on the Account tab). The controller plays on each game\u0027s layout; L3 + R3 switches to a pointer. USB keyboard and mouse supported. Pick CloudMoon\u0027s server in Settings, Plugins, CloudMoon.",
-    "updated":  "2026-11-22T17:27:03Z",
+    "whatsNew":  "Fixes and improvements to playing games.",
+    "updated":  "2026-11-30T03:34:05Z",
     "apps":  "deepwater",
     "minAppVersion":  77,
     "module":  {
                    "path":  "deepwater/cloudmoon/module.sprx",
-                   "size":  52610,
-                   "sha256":  "62a11326ee3072b7d3ad5486b6a3cbddf67beb42c584187821ecc20d418ad626"
+                   "size":  55131,
+                   "sha256":  "7997040f6321e80ab5fc6b9da8ff448f9bea2a0105bc84eeb43b25defc300750"
                },
     "icon":  {
                  "path":  "deepwater/cloudmoon/icon.png",
