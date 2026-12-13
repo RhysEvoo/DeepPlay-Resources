@@ -2,8 +2,8 @@
     "id":  "youtube",
     "name":  "YouTube",
     "publisher":  "DeepPlay",
-    "version":  "0.10",
-    "versionCode":  10,
+    "version":  "0.11",
+    "versionCode":  11,
     "api":  1,
     "apiMinor":  10,
     "requires":  "Project DeepWater 00.62 or newer",
@@ -12,13 +12,13 @@
     "tags":  "Video,Media",
     "colors":  "FF0033,5A0012,140005",
     "whatsNew":  "Subscriptions starts with your channels; open one for all its videos, its @handle, subscribers and description.\nPlaylists: a History tile opens everything you\u0027ve watched, synced with your account, and Watch history shows your account\u0027s latest.\nSearch adds rows sorted by Newest and Most viewed, and Live now.\nYour own playlists keep every video (they were cut to the music ones).",
-    "updated":  "2026-11-17T20:41:52Z",
+    "updated":  "2026-12-13T06:01:42Z",
     "apps":  "deepwater",
     "minAppVersion":  62,
     "module":  {
                    "path":  "deepwater/youtube/module.sprx",
-                   "size":  44723,
-                   "sha256":  "228fa4e2b6484fb3dadfd92f6b0623097af2c92e8d38d6a9a009458aed811edc"
+                   "size":  46765,
+                   "sha256":  "67ec1617d4c54f47a694b42930fe723d73c3fdf26587d5b9e01bb20856f69929"
                },
     "icon":  {
                  "path":  "deepwater/youtube/icon.png",
