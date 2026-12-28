@@ -2,8 +2,8 @@
     "id":  "xbox",
     "name":  "Xbox",
     "publisher":  "DeepPlay",
-    "version":  "0.12",
-    "versionCode":  13,
+    "version":  "0.13",
+    "versionCode":  14,
     "api":  1,
     "apiMinor":  6,
     "requires":  "A Microsoft account, linked to your DeepPlay user",
@@ -11,14 +11,14 @@
     "description":  "Browse the games you can stream with Xbox Cloud Gaming and add them to your library, play them, see your Gamerscore and membership, and send and receive messages with your Xbox friends, all on your PS3. Link a Microsoft account to your DeepPlay user to start. Not made by or affiliated with Microsoft.",
     "tags":  "Cloud,Xbox,Social",
     "colors":  "1D9A1D,0E4D0E,041604",
-    "whatsNew":  "Search finds games as soon as the app opens, with suggestions as you type; a game\u0027s page shows its wide picture. The new look: every cloud game in one grid, with categories and sort (the grid needs DeepPlay 00.07 or Project DeepWater 00.72).",
-    "updated":  "2026-11-17T01:42:46Z",
+    "whatsNew":  "The Account tab now says you can also buy playtime for Xbox Cloud Gaming, without a Game Pass membership.",
+    "updated":  "2026-12-28T20:18:15Z",
     "apps":  "deepwater",
     "minAppVersion":  57,
     "module":  {
                    "path":  "deepwater/xbox/module.sprx",
-                   "size":  35491,
-                   "sha256":  "a5632bbaf032308de791630e264cddf61fc2b95018168ade444384a64992f8df"
+                   "size":  36168,
+                   "sha256":  "0e2ff69d1fb56c3cad7ad1e2e4cda6fd2b95b2cdb1ce021e463b46316614c59d"
                },
     "icon":  {
                  "path":  "deepwater/xbox/icon.png",

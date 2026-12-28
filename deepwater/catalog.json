@@ -1,7 +1,7 @@
 {
     "catalog":  1,
     "channel":  "early",
-    "updated":  "2026-12-13T06:01:42Z",
+    "updated":  "2026-12-28T20:18:16Z",
     "plugins":  [
                     {
                         "id":  "boosteroid",
@@ -139,8 +139,8 @@
                         "id":  "geforce-now",
                         "name":  "GeForce NOW",
                         "publisher":  "DeepPlay",
-                        "version":  "0.33",
-                        "versionCode":  40,
+                        "version":  "0.34",
+                        "versionCode":  41,
                         "api":  1,
                         "apiMinor":  6,
                         "requires":  "A GeForce NOW account (NVIDIA, or a partner such as ABYA)",
@@ -148,14 +148,14 @@
                         "description":  "Find any of the games GeForce NOW streams, add them to your library, and play them on your PS3. Sign in with your NVIDIA account, or your ABYA or other partner account, and link Steam, Epic and other stores from the Account tab. Not made by or affiliated with NVIDIA.",
                         "tags":  "Streaming,Cloud",
                         "colors":  "76B900,2D4A00,0A0F02",
-                        "whatsNew":  "Signing in from the Account tab: the QR screen says whose account it is for, and Back then Sign in again switches between NVIDIA and your country\u0027s partner (ABYA, say).",
-                        "updated":  "2026-11-21T15:09:24Z",
+                        "whatsNew":  "Every GeForce NOW partner is listed, and you pick yours from a list before signing in (with a new enough DeepPlay). Your membership shows by its provider\u0027s name, and NVIDIA\u0027s membership guide is on the Account tab.",
+                        "updated":  "2026-12-28T20:17:58Z",
                         "apps":  "deepwater",
                         "minAppVersion":  57,
                         "module":  {
                                        "path":  "deepwater/geforce-now/module.sprx",
-                                       "size":  71506,
-                                       "sha256":  "4faab6fc7caaf013b45fca76b2f565c237e1ee8e70f4b007435b30c2ed2be79d"
+                                       "size":  73377,
+                                       "sha256":  "5c686e9ace8027dddeab476d517c022d4ff2d6c33f7bde03fa3fcaf2a8eba411"
                                    },
                         "icon":  {
                                      "path":  "deepwater/geforce-now/icon.png",
@@ -205,8 +205,8 @@
                         "id":  "xbox",
                         "name":  "Xbox",
                         "publisher":  "DeepPlay",
-                        "version":  "0.12",
-                        "versionCode":  13,
+                        "version":  "0.13",
+                        "versionCode":  14,
                         "api":  1,
                         "apiMinor":  6,
                         "requires":  "A Microsoft account, linked to your DeepPlay user",
@@ -214,14 +214,14 @@
                         "description":  "Browse the games you can stream with Xbox Cloud Gaming and add them to your library, play them, see your Gamerscore and membership, and send and receive messages with your Xbox friends, all on your PS3. Link a Microsoft account to your DeepPlay user to start. Not made by or affiliated with Microsoft.",
                         "tags":  "Cloud,Xbox,Social",
                         "colors":  "1D9A1D,0E4D0E,041604",
-                        "whatsNew":  "Search finds games as soon as the app opens, with suggestions as you type; a game\u0027s page shows its wide picture. The new look: every cloud game in one grid, with categories and sort (the grid needs DeepPlay 00.07 or Project DeepWater 00.72).",
-                        "updated":  "2026-11-17T01:42:46Z",
+                        "whatsNew":  "The Account tab now says you can also buy playtime for Xbox Cloud Gaming, without a Game Pass membership.",
+                        "updated":  "2026-12-28T20:18:15Z",
                         "apps":  "deepwater",
                         "minAppVersion":  57,
                         "module":  {
                                        "path":  "deepwater/xbox/module.sprx",
-                                       "size":  35491,
-                                       "sha256":  "a5632bbaf032308de791630e264cddf61fc2b95018168ade444384a64992f8df"
+                                       "size":  36168,
+                                       "sha256":  "0e2ff69d1fb56c3cad7ad1e2e4cda6fd2b95b2cdb1ce021e463b46316614c59d"
                                    },
                         "icon":  {
                                      "path":  "deepwater/xbox/icon.png",
@@ -271,23 +271,23 @@
                         "id":  "youtube",
                         "name":  "YouTube",
                         "publisher":  "DeepPlay",
-                        "version":  "0.11",
-                        "versionCode":  11,
+                        "version":  "0.12",
+                        "versionCode":  12,
                         "api":  1,
                         "apiMinor":  10,
                         "requires":  "Project DeepWater 00.62 or newer",
                         "pitch":  "Watch YouTube on your PS3, in up to 1080p.",
-                        "description":  "Search all of YouTube and watch videos on your PS3 in 720p or 1080p (the Streaming setting\u0027s resolution). Signed in with your Google account, Home shows YouTube\u0027s recommendations for you, Subscriptions shows the newest from your channels, and Playlists brings your playlists, liked videos and Watch later. Signed out, Home is made from what you watch. Open a channel to see its videos, save videos for later, and pick up where you left off from your watch history. Signing in here also signs in YouTube Music. Not made by or affiliated with Google or YouTube.",
+                        "description":  "Search all of YouTube and watch videos on your PS3 in up to 1080p. Signed in with your Google account, Home shows YouTube\u0027s recommendations for you, Subscriptions shows the newest from your channels, and Playlists brings your playlists, liked videos and Watch later. Signed out, Home is made from what you watch. Open a channel to see its videos, save videos for later, and pick up where you left off from your watch history. Signing in here also signs in YouTube Music. Not made by or affiliated with Google or YouTube.",
                         "tags":  "Video,Media",
                         "colors":  "FF0033,5A0012,140005",
-                        "whatsNew":  "Subscriptions starts with your channels; open one for all its videos, its @handle, subscribers and description.\nPlaylists: a History tile opens everything you\u0027ve watched, synced with your account, and Watch history shows your account\u0027s latest.\nSearch adds rows sorted by Newest and Most viewed, and Live now.\nYour own playlists keep every video (they were cut to the music ones).",
-                        "updated":  "2026-12-13T06:01:42Z",
+                        "whatsNew":  "Videos dubbed into other languages play in their original language, instead of whichever came last.\nOn a newer DeepPlay: pick a video\u0027s audio language, choose from the qualities it really has, and have its captions translated when YouTube allows it.\nTall videos play sharper, and captions no longer show stray colour codes.",
+                        "updated":  "2026-12-28T20:17:18Z",
                         "apps":  "deepwater",
                         "minAppVersion":  62,
                         "module":  {
                                        "path":  "deepwater/youtube/module.sprx",
-                                       "size":  46765,
-                                       "sha256":  "67ec1617d4c54f47a694b42930fe723d73c3fdf26587d5b9e01bb20856f69929"
+                                       "size":  53625,
+                                       "sha256":  "6ba9496d71b22038ca000c2df8a058d9e8af631271caf9651a2edfe7c3493e87"
                                    },
                         "icon":  {
                                      "path":  "deepwater/youtube/icon.png",
@@ -304,23 +304,23 @@
                         "id":  "youtube-music",
                         "name":  "YouTube Music",
                         "publisher":  "DeepPlay",
-                        "version":  "0.14",
-                        "versionCode":  13,
+                        "version":  "0.15",
+                        "versionCode":  14,
                         "api":  1,
                         "apiMinor":  9,
                         "requires":  "Project DeepWater 00.61 or newer",
                         "pitch":  "Listen to YouTube Music on your PS3, in the background while you browse.",
-                        "description":  "Sign in with your Google account to bring your YouTube playlists and liked videos. Browse YouTube Music\u0027s home, new releases and charts, search for songs, albums, artists and playlists, and play them on your PS3. Music keeps playing in the background while you go round DeepPlay, with the Control Center\u0027s Music card to pause and skip, and stops when a game starts. Save songs, albums and playlists to your library on this PS3. Signed out, everything but your own playlists works. Not made by or affiliated with Google or YouTube.",
+                        "description":  "Sign in with your Google account to bring your YouTube playlists and liked videos. Browse YouTube Music\u0027s home, new releases and charts, search for songs, albums, artists and playlists, and play them on your PS3. Music keeps playing in the background while you go round DeepPlay, with the Control Center\u0027s Music card to pause and skip, and with a newer DeepPlay it plays on beside a streamed game. Save songs, albums and playlists to your library on this PS3. Signed out, everything but your own playlists works. Not made by or affiliated with Google or YouTube.",
                         "tags":  "Music,Media",
                         "colors":  "FF0033,5A0012,140005",
-                        "whatsNew":  "Home is more yours: Your favourites and Because you like an artist you play, and once it knows what you listen to, trending and chart rows leave the first page.\nUp next fills with what plays after as soon as a song starts (needs DeepWater 00.73).",
-                        "updated":  "2026-11-17T20:41:54Z",
+                        "whatsNew":  "Songs play in their own language and at their normal volume.\nArtist pages have albums, singles and similar artists, songs can take you to their artist and album, and Browse has moods and genres, on a DeepPlay with the newest music app.\nA page that couldn\u0027t be loaded is tried again. Unliking a song keeps it in Recently Played, and liked songs show there too. Each user\u0027s Home stays their own.",
+                        "updated":  "2026-12-28T20:17:35Z",
                         "apps":  "deepwater",
                         "minAppVersion":  61,
                         "module":  {
                                        "path":  "deepwater/youtube-music/module.sprx",
-                                       "size":  45935,
-                                       "sha256":  "3f7cc2e5b027c255c43588b098d87d5ae4f8e46775c7a8cda7c512c00c573071"
+                                       "size":  51682,
+                                       "sha256":  "af393ec29bdb93516c5c21937d02c26d4fe1c7a670efc078c9129d35e46535ac"
                                    },
                         "icon":  {
                                      "path":  "deepwater/youtube-music/icon.png",

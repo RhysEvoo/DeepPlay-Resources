@@ -2,8 +2,8 @@
     "id":  "geforce-now",
     "name":  "GeForce NOW",
     "publisher":  "DeepPlay",
-    "version":  "0.33",
-    "versionCode":  40,
+    "version":  "0.34",
+    "versionCode":  41,
     "api":  1,
     "apiMinor":  6,
     "requires":  "A GeForce NOW account (NVIDIA, or a partner such as ABYA)",
@@ -11,14 +11,14 @@
     "description":  "Find any of the games GeForce NOW streams, add them to your library, and play them on your PS3. Sign in with your NVIDIA account, or your ABYA or other partner account, and link Steam, Epic and other stores from the Account tab. Not made by or affiliated with NVIDIA.",
     "tags":  "Streaming,Cloud",
     "colors":  "76B900,2D4A00,0A0F02",
-    "whatsNew":  "Signing in from the Account tab: the QR screen says whose account it is for, and Back then Sign in again switches between NVIDIA and your country\u0027s partner (ABYA, say).",
-    "updated":  "2026-11-21T15:09:24Z",
+    "whatsNew":  "Every GeForce NOW partner is listed, and you pick yours from a list before signing in (with a new enough DeepPlay). Your membership shows by its provider\u0027s name, and NVIDIA\u0027s membership guide is on the Account tab.",
+    "updated":  "2026-12-28T20:17:58Z",
     "apps":  "deepwater",
     "minAppVersion":  57,
     "module":  {
                    "path":  "deepwater/geforce-now/module.sprx",
-                   "size":  71506,
-                   "sha256":  "4faab6fc7caaf013b45fca76b2f565c237e1ee8e70f4b007435b30c2ed2be79d"
+                   "size":  73377,
+                   "sha256":  "5c686e9ace8027dddeab476d517c022d4ff2d6c33f7bde03fa3fcaf2a8eba411"
                },
     "icon":  {
                  "path":  "deepwater/geforce-now/icon.png",
